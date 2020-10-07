@@ -1,13 +1,14 @@
 ## New Element Object
-**Return:** New Constructor Prototype Instance Reference of the created object stored under:
 
-`LCARS.active['idOfElement']`
+<div class="description">
+<p><strong>Return:</strong>  New Constructor Prototype Instance Reference of the created object stored under:</p></div>
 
-`LCARS.active.idOfElement`
+`LCARS.active['idOfElement']`<br>
+`LCARS.active.idOfElement`<br>
+`log: {data: {…}, receiver: {…}, event: {…}, broadcast: {…}, delete: {…}, …}`
 
-`log: {data: {…}, receiver: {…}, event: {…}, broadcast: {…}, delete: {…}, …}`
-
-`//Basic Usage
+<pre class="code hidden">
+//Basic Usage
 var element = LCARS.create({type:'button', color:'bg-blue-1', label:'Button'});
 
 //Append To Body
@@ -18,4 +19,4 @@ var aElements = LCARS.create([
     {type:'button', color:'bg-blue-1', label:'Button'}, 
     {type:'button', color:'bg-blue-1', label:'Button'}
 ]);
-`
+</pre>
