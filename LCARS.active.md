@@ -12,7 +12,8 @@ The object.dom is a jQuery reference so it does not need to be wrapped as $(obje
 LCARS.active.buttonSID0ewokltiq
 
 {
-    "data":{
+    
+"data":{
 
       "type":"button",
       "id":"buttonSID0ewokltiq",
