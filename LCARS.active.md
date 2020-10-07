@@ -8,10 +8,11 @@ Type Setting is hardcoded and can not be updated with any of the settings. A uni
 The object.dom is a jQuery reference so it does not need to be wrapped as $(object.dom);
 
 `
+
 LCARS.active.buttonSID0ewokltiq
 
 {
-   "data":{
+    "data":{
 
       "type":"button",
       "id":"buttonSID0ewokltiq",
