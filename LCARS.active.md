@@ -12,6 +12,7 @@ LCARS.active.buttonSID0ewokltiq
 
 {
    "data":{
+
       "type":"button",
       "id":"buttonSID0ewokltiq",
       "version":"round-left",
