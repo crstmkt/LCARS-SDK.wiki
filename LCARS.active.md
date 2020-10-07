@@ -1,4 +1,4 @@
-Active Elements/Widgets
+## Active Elements/Widgets
 All generated element/widget instances are stored with the key being the element/widget ID.
 
 LCARS.active
@@ -7,22 +7,22 @@ Type Setting is hardcoded and can not be updated with any of the settings. A uni
 
 The object.dom is a jQuery reference so it does not need to be wrapped as $(object.dom);
 
-LCARS.active.buttonSID0ewokltiq
+`LCARS.active.buttonSID0ewokltiq`
 
-{
-   "data":{
-      "type":"button",
-      "id":"buttonSID0ewokltiq",
-      "version":"round-left",
-      "color":"bg-blue-2",
-      "flexc":"h"
-   },
-   "receiver":{},
-   "event":{},
-   "broadcast":{},
-   "delete":{},
-   "dom":{
-      "0":div#buttonSID0ewokltiq.button.round-left.bg-blue-2.flex-c-h,
-      "length":1
-   }
-}
+`{`
+   `"data":{`
+      `"type":"button",`
+      `"id":"buttonSID0ewokltiq",`
+      `"version":"round-left",`
+      `"color":"bg-blue-2",`
+      `"flexc":"h"`
+   `},`
+   `"receiver":{},`
+   `"event":{},`
+   `"broadcast":{},`
+   `"delete":{},`
+   `"dom":{`
+      `"0":div#buttonSID0ewokltiq.button.round-left.bg-blue-2.flex-c-h,`
+      `"length":1`
+   `}`
+`}`
