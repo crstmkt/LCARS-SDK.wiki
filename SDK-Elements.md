@@ -9,6 +9,8 @@ Small and Tiny sizing the label and altLabel are hidden by default.
 `{type:'bar', color:'bg-blue-1', label:'14', size:'medium'}`<br>
 `{size:'xlarge | large | medium | small | tiny'}`
 
+[Bar example code](https://github.com/crstmkt/LCARS-SDK/tree/master/examples/bar)
+
 ### Block
 
 Generally non-mouse/touch interactive.
