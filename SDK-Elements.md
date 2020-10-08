@@ -18,7 +18,7 @@ Generally non-mouse/touch interactive.
 `{type:'block', color:'bg-blue-1', label:'14'}`<br>
 `No Special Settings`
 
-[Block Example](https://github.com/crstmkt/LCARS-SDK/tree/master/examples/block)
+[Block example code](https://github.com/crstmkt/LCARS-SDK/tree/master/examples/block)
 
 ### Button
 
