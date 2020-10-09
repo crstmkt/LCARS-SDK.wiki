@@ -25,6 +25,8 @@ Generally non-mouse/touch interactive.
 `{type:'button', color:'bg-blue-1', label:'14', altLabel:'Energy Level'}`<br>
 `{version:'round | round-right | round-left'}`
 
+[Button example code](https://github.com/crstmkt/LCARS-SDK/tree/master/examples/button)
+
 ### Cap
 
 Label and altLabel will be hidden by default on the small, medium and tiny sizing.
