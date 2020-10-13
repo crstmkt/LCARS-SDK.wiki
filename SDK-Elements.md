@@ -35,6 +35,8 @@ Label and altLabel will be hidden by default on the small, medium and tiny sizin
 `{version:'round | round-right | round-left'}`
 `{size:'xlarge | large | medium | small | tiny'}`
 
+[Cap example code](https://github.com/crstmkt/LCARS-SDK/tree/master/examples/cap)
+
 ### Complex Button
 
 These buttons are a parent container with child elements:  Buttons, Blocks, Text, Caps & Child Complex Buttons.
