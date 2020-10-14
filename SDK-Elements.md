@@ -84,7 +84,7 @@ This is to generate non-LCARS based DOM elements, like input fields or non-LCARS
 
 ### Text
 
-`{type:'text', color:'bg-text-1', text:'Some Text'}`<br>
+`{type:'text', color:'text-blue-1', text:'Some Text'}`<br>
 
 ### Title
 
