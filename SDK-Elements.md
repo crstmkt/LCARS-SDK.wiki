@@ -46,6 +46,8 @@ Mouse/Touch events can be applied to the parent wrapper when passed through its 
 `{type:'complexButton', children:[{...}, {...}, {...}]}`<br>
 `{colors:['array', 'of', 'color', 'strings'}`
 
+[Complex Button example code ](https://github.com/crstmkt/LCARS-SDK/tree/master/examples/complexButton)
+
 ### Elbow
 
 `{type:'elbow', direction:'bottom-left', color:'bg-blue-1', label:'LCARS'}`<br>
